@@ -1,0 +1,43 @@
+Node.js is an environment to run the javascript in the backend.
+
+javascript - frontend validation
+mirror HTML Manipulation
+ajax calls
+angular js
+knockout js
+backbone js
+Angular 
+ReactJS
+
+2009 - Ryan Dhal - That helped javascript to run the backend - node.js
+
+MEAN stack developer
+
+M - MongoDB - BSON file / JSON
+E - Expressjs - javascript
+A -  Angular js - javascript
+N -  Node js - javascript
+
+1. npm init
+2. npm install package (express)
+3. This will create node_modules folder
+
+HTML CSS
+--------------
+CSS - Cascading Stylesheet - To Format the layout of my webpage.
+-With CSS you can control the color, font, size of the text,
+element position, background, background images, background colors.
+CSS - Can be added to HTML document in 3 ways
+
+Inline - By using style attribute inside HTML Element
+Internal - By using <style> element in <head> section
+External - By using <link> element to link external css
+
+CSS Color, Fonts,sizes
+-------------------------
+color - define the text of your color
+font-family - define font to be used
+font-size -  define size of the font
+border - define border for allhtml element
+padding - define space between your text and border
+Video complete :3nd
